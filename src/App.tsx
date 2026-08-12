@@ -24,7 +24,7 @@ export default function App() {
         <div className="flex items-center gap-3">
           <a href="#" className="flex items-center gap-3">
             <img src="/images/Logo.png" alt="Rantang Logo" className="h-8 md:h-10 w-auto object-contain" />
-            <span className="font-display text-heading text-terracotta tracking-tight">Rantang</span>
+            <span className="font-display text-heading text-terracotta tracking-tight">Rantangku</span>
           </a>
         </div>
         <div className="flex items-center">
